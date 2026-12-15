@@ -1,0 +1,31 @@
+{
+  "home": {
+    "greeting_named": "Bonjour, {name}",
+    "greeting": "Bonjour!",
+    "exam_in_days": "পরীক্ষার আর {n} দিন বাকি",
+    "exam_tomorrow": "আগামীকাল পরীক্ষা – আপনি পারবেন",
+    "exam_today": "আজ পরীক্ষা – শুভকামনা!",
+    "motivation": "প্রতিদিন একটু অনুশীলন অনেক দূর এগিয়ে নেয়।",
+    "streak_label": "টানা {n} দিনের পড়াশোনা",
+    "settings_tooltip": "রিমাইন্ডার ও সেটিংস",
+    "readiness_title": "পরীক্ষার প্রস্তুতি",
+    "readiness_semantics": "পরীক্ষার প্রস্তুতি {n}%",
+    "readiness_gap": "পরীক্ষার দিনের আগে {target}% লক্ষ্য রাখুন। আপনি আর {n} পয়েন্ট দূরে।",
+    "readiness_ready": "আপনি প্রস্তুত। দক্ষতা ধরে রাখতে অনুশীলন চালিয়ে যান।",
+    "goal_progress": "আজকের লক্ষ্য · {goal}টির মধ্যে {done}টি প্রশ্ন",
+    "goal_done": "লক্ষ্য পূরণ · আজ {done}টি প্রশ্ন",
+    "continue": "চালিয়ে যান",
+    "mock_title": "মক পরীক্ষা",
+    "mock_meta": "{n} প্রশ্ন · {m} মিনিট",
+    "mock_badge_free": "{n}টি ফ্রি",
+    "mock_badge_unlimited": "সীমাহীন",
+    "review_title": "স্মার্ট রিভিউ",
+    "review_meta": "আপনার সবচেয়ে দুর্বল প্রশ্নগুলো",
+    "review_due": "আজ {n}টি রিভিউ বাকি",
+    "review_none": "এখনো রিভিউ করার কিছু নেই",
+    "continue_title": "অনুশীলন চালিয়ে যান",
+    "mastered_pct": "{n}% আয়ত্ত",
+    "upsell_title": "সব {n}টি প্রশ্ন আনলক করুন",
+    "upsell_subtitle": "আজীবন অ্যাক্সেস"
+  }
+}

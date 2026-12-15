@@ -1,0 +1,31 @@
+{
+  "home": {
+    "greeting_named": "Bonjour، {name}",
+    "greeting": "Bonjour!",
+    "exam_in_days": "ازموینې ته {n} ورځې پاتې دي",
+    "exam_tomorrow": "ازموینه سبا ده – تاسو یې کولی شئ",
+    "exam_today": "د ازموینې ورځ – بریالي اوسئ!",
+    "motivation": "هره ورځ لږ تمرین ډېر توپیر راولي.",
+    "streak_label": "{n} ورځې پرله‌پسې زده‌کړه",
+    "settings_tooltip": "یادونې او ترتیبات",
+    "readiness_title": "ازموینې ته چمتووالی",
+    "readiness_semantics": "ازموینې ته چمتووالی {n}٪",
+    "readiness_gap": "د ازموینې له ورځې مخکې {target}٪ ته ورسېږئ. تاسو {n} نمرې لرې یاست.",
+    "readiness_ready": "تاسو چمتو یاست. د خپل کچې ساتلو لپاره تمرین ته دوام ورکړئ.",
+    "goal_progress": "د نن ورځې موخه · له {goal} پوښتنو {done}",
+    "goal_done": "موخه بشپړه شوه · نن {done} پوښتنې",
+    "continue": "دوام ورکړئ",
+    "mock_title": "ازمایښتي ازموینه",
+    "mock_meta": "{n} پوښتنې · {m} دقیقې",
+    "mock_badge_free": "{n} وړیا",
+    "mock_badge_unlimited": "نامحدود",
+    "review_title": "هوښیاره بیاکتنه",
+    "review_meta": "ستاسو تر ټولو کمزورې پوښتنې",
+    "review_due": "نن {n} د بیاکتنې لپاره",
+    "review_none": "لا د بیاکتنې لپاره څه نشته",
+    "continue_title": "تمرین ته دوام ورکړئ",
+    "mastered_pct": "{n}٪ زده شوي",
+    "upsell_title": "ټولې {n} پوښتنې خلاصې کړئ",
+    "upsell_subtitle": "د ټول عمر لاسرسی"
+  }
+}

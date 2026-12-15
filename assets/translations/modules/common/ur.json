@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "جاری رکھیں",
+    "next": "اگلا",
+    "skip": "چھوڑیں",
+    "skip_for_now": "بعد میں",
+    "retry": "دوبارہ کوشش کریں",
+    "close": "بند کریں",
+    "cancel": "منسوخ",
+    "save": "محفوظ کریں",
+    "done": "ہو گیا",
+    "and": "اور",
+    "see_all": "سب دیکھیں",
+    "error_title": "کچھ غلط ہو گیا",
+    "error_message": "اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
+    "session_error": "آپ کا سیشن بحال نہیں ہو سکا۔",
+    "disclaimer": "آزاد تعلیمی ایپ · فرانسیسی ریاست سے وابستہ نہیں",
+    "premium": "پریمیم",
+    "free": "مفت",
+    "questions_count": "{n} سوالات",
+    "percent": "{n}%"
+  },
+  "nav": {
+    "home": "ہوم",
+    "practice": "مشق",
+    "exam": "امتحان",
+    "progress": "پیش رفت",
+    "profile": "پروفائل"
+  },
+  "topics": {
+    "republic": {
+      "title": "La République",
+      "description": "علامات، نعرہ، سیکولرزم اور آئین"
+    },
+    "history": {
+      "title": "Histoire de France",
+      "description": "اہم تاریخیں، شخصیات اور واقعات"
+    },
+    "values": {
+      "title": "Valeurs et principes",
+      "description": "حقوق، فرائض اور جمہوری اقدار"
+    },
+    "situations": {
+      "title": "Situations pratiques",
+      "description": "فرانس میں روزمرہ زندگی کے حالات"
+    },
+    "society": {
+      "title": "Société et culture",
+      "description": "ثقافت، جغرافیہ اور روزمرہ زندگی"
+    },
+    "institutions": {
+      "title": "Institutions",
+      "description": "ریاست اور اس کے ادارے کیسے کام کرتے ہیں"
+    }
+  }
+}

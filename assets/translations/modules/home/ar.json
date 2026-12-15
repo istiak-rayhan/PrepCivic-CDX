@@ -1,0 +1,31 @@
+{
+  "home": {
+    "greeting_named": "Bonjour، {name}",
+    "greeting": "Bonjour!",
+    "exam_in_days": "الأيام المتبقية على الامتحان: {n}",
+    "exam_tomorrow": "الامتحان غدًا – أنت قادر على ذلك",
+    "exam_today": "يوم الامتحان – بالتوفيق!",
+    "motivation": "قليل من التدريب كل يوم يصنع فرقًا كبيرًا.",
+    "streak_label": "أيام الدراسة المتتالية: {n}",
+    "settings_tooltip": "التذكيرات والإعدادات",
+    "readiness_title": "الجاهزية للامتحان",
+    "readiness_semantics": "الجاهزية للامتحان {n}٪",
+    "readiness_gap": "استهدف {target}٪ قبل يوم الامتحان. ما زال ينقصك {n} نقطة.",
+    "readiness_ready": "أنت جاهز. واصل التدريب لتحافظ على مستواك.",
+    "goal_progress": "هدف اليوم · {done} من {goal} سؤال",
+    "goal_done": "تم بلوغ الهدف · {done} سؤال اليوم",
+    "continue": "متابعة",
+    "mock_title": "امتحان تجريبي",
+    "mock_meta": "{n} سؤال · {m} دقيقة",
+    "mock_badge_free": "{n} مجاني",
+    "mock_badge_unlimited": "غير محدود",
+    "review_title": "مراجعة ذكية",
+    "review_meta": "أصعب الأسئلة بالنسبة لك",
+    "review_due": "{n} للمراجعة اليوم",
+    "review_none": "لا شيء للمراجعة بعد",
+    "continue_title": "واصل التدريب",
+    "mastered_pct": "إتقان {n}٪",
+    "upsell_title": "افتح جميع الأسئلة ({n})",
+    "upsell_subtitle": "وصول مدى الحياة"
+  }
+}

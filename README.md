@@ -4,6 +4,13 @@ This is the independently maintained, audited and corrected PrepCivic mobile app
 
 Repository name: `PrepCivic-CDX`. The application name, Firebase configuration, RevenueCat product identifiers and store bundle ID remain those of PrepCivic so builds can update the existing app.
 
+## PrepCivic 2.0
+
+Version 2.0 is a full redesign and re-architecture built on this audited source:
+feature-first Flutter app (Riverpod 3, go_router), light/dark design system mirrored from Figma
+(`TjFGYlCPTF2SWCpDBHtJ5a`), database v3 with fast seeding, bookmarks and exam answer history, balanced timed mock
+exams, six UI languages with RTL. Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) before changing code.
+
 ## Review and validation
 
 Read [AUDIT.md](AUDIT.md) for the implemented fixes, remaining findings and TestFlight acceptance checks. [SOURCE_CHANGES.md](SOURCE_CHANGES.md) lists changes against the supplied original ZIP.
@@ -14,8 +21,9 @@ Local validation: 36 Flutter regression tests and 26 SQLite checks passed; stati
 
 ```sh
 flutter pub get
+flutter analyze --no-fatal-infos
 flutter test
-flutter analyze
+python tools/verify_selection_sql.py
 ```
 
 ## iOS build

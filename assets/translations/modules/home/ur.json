@@ -1,0 +1,31 @@
+{
+  "home": {
+    "greeting_named": "Bonjour، {name}",
+    "greeting": "Bonjour!",
+    "exam_in_days": "امتحان میں {n} دن باقی",
+    "exam_tomorrow": "امتحان کل ہے – آپ کر سکتے ہیں",
+    "exam_today": "آج امتحان ہے – گڈ لک!",
+    "motivation": "روزانہ تھوڑی سی مشق بہت فرق ڈالتی ہے۔",
+    "streak_label": "مسلسل {n} دن کی پڑھائی",
+    "settings_tooltip": "یاد دہانیاں اور ترتیبات",
+    "readiness_title": "امتحان کی تیاری",
+    "readiness_semantics": "امتحان کی تیاری {n}%",
+    "readiness_gap": "امتحان کے دن سے پہلے {target}% کا ہدف رکھیں۔ آپ {n} پوائنٹس دور ہیں۔",
+    "readiness_ready": "آپ تیار ہیں۔ تیاری برقرار رکھنے کے لیے مشق جاری رکھیں۔",
+    "goal_progress": "آج کا ہدف · {goal} میں سے {done} سوالات",
+    "goal_done": "ہدف مکمل · آج {done} سوالات",
+    "continue": "جاری رکھیں",
+    "mock_title": "فرضی امتحان",
+    "mock_meta": "{n} سوالات · {m} منٹ",
+    "mock_badge_free": "{n} مفت",
+    "mock_badge_unlimited": "لامحدود",
+    "review_title": "اسمارٹ دہرائی",
+    "review_meta": "آپ کے سب سے کمزور سوالات",
+    "review_due": "آج {n} دہرانے ہیں",
+    "review_none": "ابھی دہرانے کو کچھ نہیں",
+    "continue_title": "مشق جاری رکھیں",
+    "mastered_pct": "{n}% مہارت",
+    "upsell_title": "تمام {n} سوالات ان لاک کریں",
+    "upsell_subtitle": "تاحیات رسائی"
+  }
+}
