@@ -1,0 +1,81 @@
+{
+  "auth": {
+    "continue_apple": "Continuer avec Apple",
+    "continue_google": "Continuer avec Google",
+    "have_account": "Vous avez déjà un compte ?",
+    "log_in": "Se connecter",
+    "create_account": "Créer un compte",
+    "legal_prefix": "En continuant, vous acceptez nos",
+    "agree_prefix": "J'accepte les",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité",
+    "hub": {
+      "headline": "Réussissez votre examen civique en toute confiance",
+      "proof_questions": "854 questions",
+      "proof_themes": "6 thèmes",
+      "proof_languages": "6 langues",
+      "title": "Créez votre compte gratuit",
+      "subtitle": "Synchronisez votre progression et débloquez votre examen blanc gratuit.",
+      "continue_email": "Continuer avec un e-mail",
+      "guest": "Continuer en invité"
+    },
+    "fields": {
+      "name": "Nom complet",
+      "email": "E-mail",
+      "password": "Mot de passe"
+    },
+    "strength": {
+      "0": "",
+      "1": "Mot de passe faible",
+      "2": "Presque",
+      "3": "Mot de passe fort",
+      "4": "Mot de passe très fort"
+    },
+    "sign_up": {
+      "title": "Créer un compte",
+      "cta": "Créer mon compte",
+      "guest_banner": "Votre progression d'invité sera transférée sur votre nouveau compte."
+    },
+    "login": {
+      "title": "Bon retour",
+      "subtitle": "Connectez-vous pour synchroniser votre progression et votre accès premium.",
+      "forgot": "Mot de passe oublié ?",
+      "cta": "Se connecter",
+      "no_account": "Nouveau sur PrepCivic ?"
+    },
+    "verify": {
+      "title": "Vérifiez votre boîte mail",
+      "body": "Nous avons envoyé un lien de vérification à {email}. Touchez-le pour activer votre compte.",
+      "spam_tip": "Introuvable ? Vérifiez vos courriers indésirables ou promotions.",
+      "open_mail": "Ouvrir la messagerie",
+      "done": "J'ai vérifié mon e-mail",
+      "resend": "Renvoyer l'e-mail",
+      "resend_in": "Renvoyer dans {s} s",
+      "resent": "E-mail de vérification renvoyé.",
+      "not_yet": "Pas encore vérifié. Touchez d'abord le lien dans l'e-mail.",
+      "no_mail_app": "Aucune application de messagerie trouvée."
+    },
+    "forgot": {
+      "title": "Réinitialiser le mot de passe",
+      "subtitle": "Saisissez l'e-mail utilisé à l'inscription et nous vous enverrons un lien sécurisé.",
+      "cta": "Envoyer le lien",
+      "sent_title": "Lien envoyé",
+      "sent_body": "Consultez {email}. Le lien expire dans 1 heure.",
+      "back": "Retour à la connexion"
+    },
+    "errors": {
+      "name_required": "Veuillez saisir votre nom.",
+      "invalid_email": "Veuillez saisir une adresse e-mail valide.",
+      "weak_password": "Au moins 8 caractères avec un chiffre et une lettre.",
+      "accept_terms": "Veuillez accepter les conditions d'utilisation.",
+      "fill_all": "Veuillez saisir votre e-mail et votre mot de passe.",
+      "invalid_credentials": "E-mail ou mot de passe incorrect.",
+      "email_in_use": "Un compte existe déjà avec cet e-mail. Connectez-vous.",
+      "user_disabled": "Ce compte a été désactivé.",
+      "too_many_requests": "Trop de tentatives. Patientez un instant puis réessayez.",
+      "network": "Pas de connexion. Vérifiez Internet et réessayez.",
+      "reauth_required": "Veuillez vous reconnecter pour continuer.",
+      "generic": "Une erreur est survenue. Veuillez réessayer."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "Continue",
+    "next": "Next",
+    "skip": "Skip",
+    "skip_for_now": "Skip for now",
+    "retry": "Try again",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save",
+    "done": "Done",
+    "and": "and",
+    "see_all": "See all",
+    "error_title": "Something went wrong",
+    "error_message": "Check your connection and try again.",
+    "session_error": "We couldn't restore your session.",
+    "disclaimer": "Independent study app · Not affiliated with the French State",
+    "premium": "Premium",
+    "free": "Free",
+    "questions_count": "{n} questions",
+    "percent": "{n}%"
+  },
+  "nav": {
+    "home": "Home",
+    "practice": "Practice",
+    "exam": "Exam",
+    "progress": "Progress",
+    "profile": "Profile"
+  },
+  "topics": {
+    "republic": {
+      "title": "La République",
+      "description": "Symbols, motto, laïcité and the Constitution"
+    },
+    "history": {
+      "title": "Histoire de France",
+      "description": "Key dates, figures and events"
+    },
+    "values": {
+      "title": "Valeurs et principes",
+      "description": "Rights, duties and republican values"
+    },
+    "situations": {
+      "title": "Situations pratiques",
+      "description": "Everyday life situations in France"
+    },
+    "society": {
+      "title": "Société et culture",
+      "description": "Culture, geography and daily life"
+    },
+    "institutions": {
+      "title": "Institutions",
+      "description": "How the State and its institutions work"
+    }
+  }
+}

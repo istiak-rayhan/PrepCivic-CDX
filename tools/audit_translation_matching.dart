@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
-import '../lib/services/question_csv.dart';
-import '../lib/services/question_text.dart';
+import 'package:prepcivic_app/data/content/question_csv.dart';
+import 'package:prepcivic_app/data/content/question_text.dart';
 
 void main() {
   final report = <String, dynamic>{};

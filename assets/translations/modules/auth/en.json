@@ -1,0 +1,81 @@
+{
+  "auth": {
+    "continue_apple": "Continue with Apple",
+    "continue_google": "Continue with Google",
+    "have_account": "Already have an account?",
+    "log_in": "Log in",
+    "create_account": "Create account",
+    "legal_prefix": "By continuing you agree to our",
+    "agree_prefix": "I agree to the",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "hub": {
+      "headline": "Pass your civic exam with confidence",
+      "proof_questions": "854 questions",
+      "proof_themes": "6 themes",
+      "proof_languages": "6 languages",
+      "title": "Create your free account",
+      "subtitle": "Save progress across devices and unlock your free mock exam.",
+      "continue_email": "Continue with email",
+      "guest": "Continue as guest"
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "password": "Password"
+    },
+    "strength": {
+      "0": "",
+      "1": "Weak password",
+      "2": "Almost there",
+      "3": "Strong password",
+      "4": "Very strong password"
+    },
+    "sign_up": {
+      "title": "Create account",
+      "cta": "Create account",
+      "guest_banner": "Your guest progress will be moved to your new account."
+    },
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Log in to sync your progress and premium access.",
+      "forgot": "Forgot password?",
+      "cta": "Log in",
+      "no_account": "New to PrepCivic?"
+    },
+    "verify": {
+      "title": "Check your inbox",
+      "body": "We sent a verification link to {email}. Tap it to activate your account.",
+      "spam_tip": "Can't find it? Check your spam or promotions folder.",
+      "open_mail": "Open mail app",
+      "done": "I've verified my email",
+      "resend": "Resend email",
+      "resend_in": "Resend in {s}s",
+      "resent": "Verification email sent again.",
+      "not_yet": "Not verified yet. Tap the link in the email first.",
+      "no_mail_app": "No mail app found."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "subtitle": "Enter the email you used to sign up and we'll send you a secure reset link.",
+      "cta": "Send reset link",
+      "sent_title": "Link sent",
+      "sent_body": "Check {email}. The link expires in 1 hour.",
+      "back": "Back to log in"
+    },
+    "errors": {
+      "name_required": "Please enter your name.",
+      "invalid_email": "Please enter a valid email address.",
+      "weak_password": "Use at least 8 characters with a number and a letter.",
+      "accept_terms": "Please accept the Terms of Use to continue.",
+      "fill_all": "Please enter your email and password.",
+      "invalid_credentials": "Incorrect email or password.",
+      "email_in_use": "An account already exists with this email. Log in instead.",
+      "user_disabled": "This account has been disabled.",
+      "too_many_requests": "Too many attempts. Please wait a moment and try again.",
+      "network": "No connection. Check your internet and try again.",
+      "reauth_required": "Please log in again to continue.",
+      "generic": "Something went wrong. Please try again."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "onboarding": {
+    "tagline": "Préparez l'examen civique français",
+    "language": {
+      "title": "Choisissez votre langue",
+      "subtitle": "Les questions restent en français, comme à l'examen. Les traductions vous aident à les comprendre.",
+      "rtl": "de droite à gauche"
+    },
+    "intro": {
+      "step": "{n} sur {total}",
+      "start": "Commencer",
+      "practice": {
+        "title": "Entraînez-vous dans votre langue",
+        "body": "854 questions d'examen en français, traduites en anglais, arabe, ourdou, pachto et bengali.",
+        "sample": "What is the motto of the French Republic?"
+      },
+      "exam": {
+        "title": "Entraînez-vous comme le jour J",
+        "body": "Des examens blancs chronométrés de 40 questions, puis la correction de chaque réponse.",
+        "meta": "40 questions · 6 thèmes"
+      },
+      "progress": {
+        "title": "Sachez quand vous êtes prêt",
+        "body": "Suivez votre maîtrise des 6 thèmes et votre niveau de préparation en un coup d'œil."
+      }
+    },
+    "goal": {
+      "step": "Étape 1 sur 2",
+      "title": "Que préparez-vous ?",
+      "subtitle": "Nous adaptons votre entraînement et vous recommandons la bonne formule.",
+      "multi_year": {
+        "title": "Carte de séjour pluriannuelle",
+        "subtitle": "Titre de séjour de 2 à 4 ans"
+      },
+      "ten_year": {
+        "title": "Carte de résident",
+        "subtitle": "Titre de séjour de 10 ans"
+      },
+      "nationality": {
+        "title": "Nationalité française",
+        "subtitle": "Naturalisation (décret ou mariage)"
+      },
+      "exploring": {
+        "title": "Je découvre",
+        "subtitle": "Essayer l'application avant de décider"
+      },
+      "date_label": "Date de l'examen (facultatif)",
+      "date_hint": "Choisir une date"
+    }
+  }
+}
