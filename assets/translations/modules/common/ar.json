@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "متابعة",
+    "next": "التالي",
+    "skip": "تخطي",
+    "skip_for_now": "لاحقًا",
+    "retry": "إعادة المحاولة",
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "done": "تم",
+    "and": "و",
+    "see_all": "عرض الكل",
+    "error_title": "حدث خطأ ما",
+    "error_message": "تحقق من اتصالك وحاول مرة أخرى.",
+    "session_error": "تعذّر استعادة جلستك.",
+    "disclaimer": "تطبيق دراسي مستقل · غير تابع للدولة الفرنسية",
+    "premium": "بريميوم",
+    "free": "مجاني",
+    "questions_count": "{n} سؤال",
+    "percent": "{n}٪"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "practice": "تدريب",
+    "exam": "امتحان",
+    "progress": "التقدّم",
+    "profile": "الملف"
+  },
+  "topics": {
+    "republic": {
+      "title": "La République",
+      "description": "الرموز والشعار والعلمانية والدستور"
+    },
+    "history": {
+      "title": "Histoire de France",
+      "description": "تواريخ وشخصيات وأحداث رئيسية"
+    },
+    "values": {
+      "title": "Valeurs et principes",
+      "description": "الحقوق والواجبات وقيم الجمهورية"
+    },
+    "situations": {
+      "title": "Situations pratiques",
+      "description": "مواقف من الحياة اليومية في فرنسا"
+    },
+    "society": {
+      "title": "Société et culture",
+      "description": "الثقافة والجغرافيا والحياة اليومية"
+    },
+    "institutions": {
+      "title": "Institutions",
+      "description": "كيف تعمل الدولة ومؤسساتها"
+    }
+  }
+}

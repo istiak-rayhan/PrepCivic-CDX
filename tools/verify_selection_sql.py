@@ -4,8 +4,8 @@ import re
 import sqlite3
 from pathlib import Path
 root = Path(__file__).resolve().parents[1]
-source = (root / 'lib/services/database_helper.dart').read_text(encoding='utf-8')
-merge_query = re.search(r"db\.rawUpdate\(\s*'''(UPDATE user_progress SET.*?)'''", source, re.S).group(1)
+source = (root / 'lib/data/db/database_helper.dart').read_text(encoding='utf-8')
+merge_query = re.search(r"\.rawUpdate\(\s*'''(UPDATE user_progress SET.*?)'''", source, re.S).group(1)
 query = re.search(r"db\.rawQuery\(\s*'''(SELECT q\.\*.*?LIMIT 10)'''", source, re.S).group(1)
 db = sqlite3.connect(':memory:')
 db.row_factory = sqlite3.Row

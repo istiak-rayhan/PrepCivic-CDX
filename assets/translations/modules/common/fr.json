@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "Continuer",
+    "next": "Suivant",
+    "skip": "Passer",
+    "skip_for_now": "Plus tard",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "done": "Terminé",
+    "and": "et",
+    "see_all": "Tout voir",
+    "error_title": "Une erreur est survenue",
+    "error_message": "Vérifiez votre connexion et réessayez.",
+    "session_error": "Impossible de restaurer votre session.",
+    "disclaimer": "Application indépendante · Non affiliée à l'État français",
+    "premium": "Premium",
+    "free": "Gratuit",
+    "questions_count": "{n} questions",
+    "percent": "{n} %"
+  },
+  "nav": {
+    "home": "Accueil",
+    "practice": "Entraînement",
+    "exam": "Examen",
+    "progress": "Progrès",
+    "profile": "Profil"
+  },
+  "topics": {
+    "republic": {
+      "title": "La République",
+      "description": "Symboles, devise, laïcité et Constitution"
+    },
+    "history": {
+      "title": "Histoire de France",
+      "description": "Dates, personnages et événements clés"
+    },
+    "values": {
+      "title": "Valeurs et principes",
+      "description": "Droits, devoirs et valeurs républicaines"
+    },
+    "situations": {
+      "title": "Situations pratiques",
+      "description": "Situations de la vie quotidienne en France"
+    },
+    "society": {
+      "title": "Société et culture",
+      "description": "Culture, géographie et vie quotidienne"
+    },
+    "institutions": {
+      "title": "Institutions",
+      "description": "Le fonctionnement de l'État et des institutions"
+    }
+  }
+}

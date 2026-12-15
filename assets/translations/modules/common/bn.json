@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "চালিয়ে যান",
+    "next": "পরবর্তী",
+    "skip": "এড়িয়ে যান",
+    "skip_for_now": "পরে",
+    "retry": "আবার চেষ্টা করুন",
+    "close": "বন্ধ করুন",
+    "cancel": "বাতিল",
+    "save": "সংরক্ষণ",
+    "done": "সম্পন্ন",
+    "and": "এবং",
+    "see_all": "সব দেখুন",
+    "error_title": "কিছু একটা ভুল হয়েছে",
+    "error_message": "সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "session_error": "আপনার সেশন পুনরুদ্ধার করা যায়নি।",
+    "disclaimer": "স্বাধীন শিক্ষা অ্যাপ · ফরাসি রাষ্ট্রের সাথে সম্পর্কিত নয়",
+    "premium": "প্রিমিয়াম",
+    "free": "ফ্রি",
+    "questions_count": "{n}টি প্রশ্ন",
+    "percent": "{n}%"
+  },
+  "nav": {
+    "home": "হোম",
+    "practice": "অনুশীলন",
+    "exam": "পরীক্ষা",
+    "progress": "অগ্রগতি",
+    "profile": "প্রোফাইল"
+  },
+  "topics": {
+    "republic": {
+      "title": "La République",
+      "description": "প্রতীক, মূলমন্ত্র, ধর্মনিরপেক্ষতা ও সংবিধান"
+    },
+    "history": {
+      "title": "Histoire de France",
+      "description": "গুরুত্বপূর্ণ তারিখ, ব্যক্তিত্ব ও ঘটনা"
+    },
+    "values": {
+      "title": "Valeurs et principes",
+      "description": "অধিকার, কর্তব্য ও প্রজাতান্ত্রিক মূল্যবোধ"
+    },
+    "situations": {
+      "title": "Situations pratiques",
+      "description": "ফ্রান্সে দৈনন্দিন জীবনের পরিস্থিতি"
+    },
+    "society": {
+      "title": "Société et culture",
+      "description": "সংস্কৃতি, ভূগোল ও দৈনন্দিন জীবন"
+    },
+    "institutions": {
+      "title": "Institutions",
+      "description": "রাষ্ট্র ও প্রতিষ্ঠানগুলো কীভাবে কাজ করে"
+    }
+  }
+}

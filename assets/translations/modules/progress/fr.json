@@ -1,0 +1,24 @@
+{
+  "progress": {
+    "title": "Progression",
+    "period": "{n} derniers jours",
+    "stat_exams": "Examens blancs",
+    "stat_average": "Score moyen",
+    "stat_streak": "Jours de suite",
+    "chart_title": "Scores aux examens blancs",
+    "pass_line": "Réussite {n}",
+    "trend_points": "{n} pts",
+    "chart_semantics": "Vos {count} derniers scores aux examens blancs : {scores}. Seuil de réussite : {pass}.",
+    "empty_title": "Aucun examen blanc pour l'instant",
+    "empty_message": "Passez un examen blanc complet de {n} questions pour suivre vos scores ici.",
+    "empty_action": "Passer un examen blanc",
+    "mastery_title": "Maîtrise par thème",
+    "history_title": "Historique des examens",
+    "score": "{score}/{total}",
+    "passed": "Réussi",
+    "not_yet": "Pas encore",
+    "duration_min": "{n} min",
+    "readiness_title": "Comment est calculée la préparation",
+    "readiness_info": "Votre niveau de préparation combine la moyenne de vos derniers examens blancs (60 %) et votre maîtrise globale des questions (40 %)."
+  }
+}

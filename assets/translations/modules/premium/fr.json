@@ -1,0 +1,59 @@
+{
+  "premium": {
+    "close": "Fermer",
+    "restore": "Restaurer",
+    "title": "PrepCivic Premium",
+    "subtitle": "Payez une fois. Gardez l’accès jusqu’à votre examen — et après.",
+    "benefits": {
+      "questions": "Les 854 questions d’entraînement avec traductions",
+      "mocks": "Examens blancs chronométrés illimités",
+      "lifetime": "Accès à vie, sans abonnement",
+      "restore": "Restaurez sur un nouveau téléphone avec votre compte de la boutique"
+    },
+    "plans": {
+      "multi_year": {
+        "title": "Carte 2–4 ans",
+        "subtitle": "Accès à vie · tout l’entraînement et les examens blancs"
+      },
+      "ten_year": {
+        "title": "Carte 10 ans",
+        "subtitle": "Accès à vie · tout l’entraînement et les examens blancs"
+      },
+      "nationality": {
+        "title": "Nationalité",
+        "subtitle": "Accès à vie · tout l’entraînement et les examens blancs"
+      }
+    },
+    "same_content": "Chaque formule débloque les mêmes questions et examens blancs. Choisissez celle qui correspond à votre démarche.",
+    "popular": "Le plus choisi",
+    "one_time": "paiement unique",
+    "unavailable": "indisponible",
+    "loading": "Chargement des formules…",
+    "unlock_for": "Débloquer pour {price}",
+    "unlock": "Débloquer Premium",
+    "legal": "Paiement unique. Sans abonnement ni renouvellement automatique.",
+    "terms": "Conditions",
+    "privacy": "Confidentialité",
+    "errors": {
+      "billing_not_allowed": "Les achats sont indisponibles sur cet appareil ou ce compte. Vérifiez votre connexion à la boutique, puis réessayez.",
+      "load_failed": "Impossible de charger les formules. Vérifiez votre connexion et réessayez.",
+      "unavailable": "Certaines formules sont indisponibles pour le moment. Réessayez ou contactez l’assistance."
+    },
+    "messages": {
+      "account_changed": "Votre compte a changé. Rouvrez cette page et réessayez.",
+      "access_pending": "Votre accès n’est pas encore confirmé. Ne payez pas à nouveau — essayez Restaurer dans un instant ou contactez l’assistance.",
+      "payment_failed": "Le paiement n’a pas pu aboutir. Veuillez réessayer.",
+      "plan_unavailable": "Cette formule est indisponible pour le moment.",
+      "restore_success": "Achats restaurés. Premium est débloqué.",
+      "restore_empty": "Aucun achat trouvé pour ce compte de la boutique.",
+      "restore_failed": "Impossible de restaurer vos achats. Veuillez réessayer."
+    },
+    "success": {
+      "title": "Bienvenue dans Premium !",
+      "body": "Votre formule {plan} est active. Toutes les questions et les examens blancs illimités sont débloqués.",
+      "receipt": "Votre reçu est envoyé par l’App Store ou Google Play. Utilisez Restaurer les achats sur un nouvel appareil.",
+      "start_exam": "Commencer un examen blanc",
+      "home": "Aller à l’accueil"
+    }
+  }
+}

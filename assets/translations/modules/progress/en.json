@@ -1,0 +1,24 @@
+{
+  "progress": {
+    "title": "Progress",
+    "period": "Last {n} days",
+    "stat_exams": "Mock exams",
+    "stat_average": "Avg. score",
+    "stat_streak": "Day streak",
+    "chart_title": "Mock exam scores",
+    "pass_line": "Pass {n}",
+    "trend_points": "{n} pts",
+    "chart_semantics": "Your last {count} mock exam scores: {scores}. Pass mark: {pass}.",
+    "empty_title": "No mock exams yet",
+    "empty_message": "Take a full {n}-question mock exam to track your scores here.",
+    "empty_action": "Take a mock exam",
+    "mastery_title": "Mastery by theme",
+    "history_title": "Exam history",
+    "score": "{score}/{total}",
+    "passed": "Passed",
+    "not_yet": "Not yet",
+    "duration_min": "{n} min",
+    "readiness_title": "How readiness works",
+    "readiness_info": "Your exam readiness combines your recent mock exam average (60%) with your overall mastery of the questions (40%)."
+  }
+}

@@ -65,3 +65,6 @@ firebase_key.json
 __pycache__/
 
 DEPENDENCY_RESULTS.txt
+
+# Gradle output when building from android/
+/android/build/

@@ -128,3 +128,30 @@ Android version code 10 was installed successfully on `PrepCivic_Play` (`emulato
 The owner-tested Google Play emulator session loaded 784 distinct bundled mock questions twice and reported a successful Firebase score save. In the later session, Google Play billing connected with country code BD and RevenueCat built offerings containing all three expected products, with store prices BDT 4,900 / 6,500 / 8,100. Earlier billing-unavailable messages predated that successful session. No app crash or Firestore permission-denied error was observed in the later captured session. A completed purchase/restore and native iOS build remain unverified. Database initialization took about 24 seconds on this emulator and needs performance investigation.
 
 The release source is `istiak-rayhan/PrepCivic-CDX`, branch `main`. New commits use the main GitHub account's noreply identity. Historical commits keep their original authors. Git commit attribution does not determine Codemagic repository access or build queue scheduling. Use an unused build number greater than the latest App Store Connect build before upload.
+
+
+## PrepCivic 2.0 redesign (15 December 2026)
+
+Branch `v2/redesign`. The audited services were kept and moved to `lib/data/`; every screen was rebuilt from the Figma
+design. Behaviours verified above were ported into the new screens and their tests were ported too (121 tests pass,
+26 SQL checks pass, analysis has no errors or warnings).
+
+Changes relevant to this audit:
+- Session gate moved from `AuthWrapper` to `SessionController` + router redirect; the same rules are tested
+  (exact tier restore, paid guest, unverified account held on verify-email, late lookup cannot restore a signed-out account, retry).
+  Unverified accounts are now kept signed in on a verify screen (resend, polling) instead of being signed out.
+- Database v3: one-batch seeding (fixes the ~24 s first launch), indexes, `bookmarks`, `exam_attempts`, `exam_answers`;
+  option rows are loaded with one query per set. Guest progress is merged into a new account at sign-up.
+- Mock exams: 40 questions balanced across the six themes, wall-clock timer, answers hidden until submit, attempt and
+  per-question answers stored locally for review. Pass mark 32/40 (80 %), confirmed by the owner.
+- Paywall: same RevenueCat rules (package IDs only, store prices, entitlement check, account-change guard, restore);
+  copy no longer implies different content per tier.
+- Invite rewards are recorded only when the share sheet reports a completed share.
+- Account deletion and logout unchanged in substance; deletion maps errors and states nothing was deleted on a wrong password.
+
+Still open:
+- Sign in with Apple / Google: UI is ready behind `AppConfig.socialSignInEnabled`; needs Firebase/Apple configuration and
+  the sign-in implementation.
+- Answer explanations: the content does not exist in the CSVs; the UI shows the correct answer instead.
+- Translation gaps listed earlier (Pashto Values) remain content work.
+- Device validation (iOS TestFlight, Android release, purchases, RTL on device) still required before release.

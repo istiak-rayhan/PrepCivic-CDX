@@ -1,0 +1,31 @@
+{
+  "home": {
+    "greeting_named": "Bonjour, {name}",
+    "greeting": "Bonjour!",
+    "exam_in_days": "Exam in {n} days",
+    "exam_tomorrow": "Exam tomorrow – you've got this",
+    "exam_today": "Exam day – good luck!",
+    "motivation": "A little practice every day goes a long way.",
+    "streak_label": "{n}-day study streak",
+    "settings_tooltip": "Reminders and settings",
+    "readiness_title": "Exam readiness",
+    "readiness_semantics": "Exam readiness {n}%",
+    "readiness_gap": "Aim for {target}% before exam day. You're {n} points away.",
+    "readiness_ready": "You're ready. Keep practising to stay sharp.",
+    "goal_progress": "Today's goal · {done} of {goal} questions",
+    "goal_done": "Goal reached · {done} questions today",
+    "continue": "Continue",
+    "mock_title": "Mock exam",
+    "mock_meta": "{n} Q · {m} min",
+    "mock_badge_free": "{n} free",
+    "mock_badge_unlimited": "Unlimited",
+    "review_title": "Smart review",
+    "review_meta": "Your weakest questions",
+    "review_due": "{n} due today",
+    "review_none": "Nothing to review yet",
+    "continue_title": "Continue practising",
+    "mastered_pct": "{n}% mastered",
+    "upsell_title": "Unlock all {n} questions",
+    "upsell_subtitle": "Lifetime access"
+  }
+}

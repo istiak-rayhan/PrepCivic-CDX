@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "title": "Settings",
+    "groups": {
+      "preferences": "Preferences",
+      "purchases": "Purchases",
+      "support": "Support",
+      "legal": "Legal",
+      "account": "Account"
+    },
+    "app_language": "App language",
+    "translation_language": "Translation language",
+    "translation_sub": "Shown under each question",
+    "translation_none": "None",
+    "appearance": "Appearance",
+    "theme": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "show_translations": "Show translations",
+    "show_translations_sub": "Display the translation under the French text",
+    "your_plan": "Your plan",
+    "restore": "Restore purchases",
+    "restoring": "Checking your purchases…",
+    "help": "Help & FAQ",
+    "contact": "Contact us",
+    "help_subject": "PrepCivic – Help",
+    "contact_subject": "PrepCivic – Contact",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "logout": "Log out",
+    "logout_confirm": {
+      "title": "Log out?",
+      "message": "Your progress stays saved to your account. Log in again anytime.",
+      "confirm": "Log out"
+    },
+    "create_account": "Create account",
+    "create_account_sub": "Save your progress and sync devices",
+    "delete": {
+      "row": "Delete account",
+      "row_sub": "Permanently delete your data",
+      "title": "Delete your account?",
+      "message": "This permanently removes your profile, progress, mock exam history and bookmarks. It can’t be undone.",
+      "purchases_note": "Purchases stay linked to your Apple/Google account and can be restored later.",
+      "password": "Confirm with your password",
+      "confirm": "Delete permanently",
+      "keep": "Keep my account",
+      "done": "Your account has been deleted.",
+      "errors": {
+        "wrong_password": "Incorrect password. Nothing was deleted.",
+        "reauth": "For security, log out, log back in and try again.",
+        "too_many": "Too many attempts. Wait a few minutes and try again.",
+        "network": "Check your connection and try again.",
+        "failed": "Account deletion couldn't be completed. Check your connection and try again."
+      }
+    },
+    "version": "PrepCivic {version} · Independent study app",
+    "link_failed": "We couldn't open that link.",
+    "error": "Something went wrong. Please try again.",
+    "app_language_screen": {
+      "title": "App language",
+      "subtitle": "Changes apply immediately. Your progress is kept.",
+      "note": "Question translations can be set separately in Settings → Translation language.",
+      "rtl": "right-to-left"
+    },
+    "translation_screen": {
+      "title": "Translation language",
+      "subtitle": "Questions stay in French, like the real exam. Choose the language shown underneath.",
+      "none_title": "French only",
+      "none_sub": "No translation under the questions"
+    },
+    "languages": {
+      "fr": "French",
+      "en": "English",
+      "ar": "Arabic",
+      "ur": "Urdu",
+      "ps": "Pashto",
+      "bn": "Bengali"
+    }
+  }
+}

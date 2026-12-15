@@ -1,0 +1,51 @@
+{
+  "onboarding": {
+    "tagline": "Prepare for the French civic exam",
+    "language": {
+      "title": "Choose your language",
+      "subtitle": "Questions stay in French, like the real exam. Translations help you understand them.",
+      "rtl": "right-to-left"
+    },
+    "intro": {
+      "step": "{n} of {total}",
+      "start": "Get started",
+      "practice": {
+        "title": "Practice in your language",
+        "body": "854 exam-style questions in French, with translations in English, Arabic, Urdu, Pashto and Bengali.",
+        "sample": "What is the motto of the French Republic?"
+      },
+      "exam": {
+        "title": "Train like the real exam",
+        "body": "Timed 40-question mock exams that mirror the civic test — then review every answer.",
+        "meta": "40 questions · 6 themes"
+      },
+      "progress": {
+        "title": "Know when you're ready",
+        "body": "Track mastery across all 6 themes and see your exam readiness at a glance."
+      }
+    },
+    "goal": {
+      "step": "Step 1 of 2",
+      "title": "What are you preparing for?",
+      "subtitle": "We'll tailor your practice plan and recommend the right plan.",
+      "multi_year": {
+        "title": "Multi-year residence card",
+        "subtitle": "Carte de séjour pluriannuelle (2–4 years)"
+      },
+      "ten_year": {
+        "title": "10-year resident card",
+        "subtitle": "Carte de résident"
+      },
+      "nationality": {
+        "title": "French nationality",
+        "subtitle": "Naturalisation (decree or marriage)"
+      },
+      "exploring": {
+        "title": "Just exploring",
+        "subtitle": "Try the app before deciding"
+      },
+      "date_label": "Exam date (optional)",
+      "date_hint": "Choose a date"
+    }
+  }
+}

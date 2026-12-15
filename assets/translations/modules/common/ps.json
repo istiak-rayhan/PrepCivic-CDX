@@ -1,0 +1,56 @@
+{
+  "common": {
+    "continue": "دوام ورکړئ",
+    "next": "بل",
+    "skip": "پرېږدئ",
+    "skip_for_now": "وروسته",
+    "retry": "بیا هڅه وکړئ",
+    "close": "بندول",
+    "cancel": "لغوه",
+    "save": "خوندي کول",
+    "done": "بشپړ",
+    "and": "او",
+    "see_all": "ټول وګورئ",
+    "error_title": "یوه ستونزه رامنځته شوه",
+    "error_message": "خپل اتصال وګورئ او بیا هڅه وکړئ.",
+    "session_error": "ستاسو ناسته بېرته نه شوه راګرځول.",
+    "disclaimer": "خپلواک زده‌کړې اپ · له فرانسوي دولت سره تړاو نه لري",
+    "premium": "پریمیم",
+    "free": "وړیا",
+    "questions_count": "{n} پوښتنې",
+    "percent": "{n}٪"
+  },
+  "nav": {
+    "home": "کور",
+    "practice": "تمرین",
+    "exam": "ازموینه",
+    "progress": "پرمختګ",
+    "profile": "پروفایل"
+  },
+  "topics": {
+    "republic": {
+      "title": "La République",
+      "description": "سمبولونه، شعار، سیکولریزم او اساسي قانون"
+    },
+    "history": {
+      "title": "Histoire de France",
+      "description": "مهمې نېټې، شخصیتونه او پېښې"
+    },
+    "values": {
+      "title": "Valeurs et principes",
+      "description": "حقونه، مکلفیتونه او جمهوري ارزښتونه"
+    },
+    "situations": {
+      "title": "Situations pratiques",
+      "description": "په فرانسه کې د ورځني ژوند حالتونه"
+    },
+    "society": {
+      "title": "Société et culture",
+      "description": "کلتور، جغرافیه او ورځنی ژوند"
+    },
+    "institutions": {
+      "title": "Institutions",
+      "description": "دولت او بنسټونه څنګه کار کوي"
+    }
+  }
+}
