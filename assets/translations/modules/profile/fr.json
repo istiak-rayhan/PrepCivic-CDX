@@ -1,0 +1,88 @@
+{
+  "profile": {
+    "title": "Profil",
+    "settings": "Réglages",
+    "edit": "Modifier le profil",
+    "fallback_name": "Candidat",
+    "premium_badge": "Premium · {plan}",
+    "free_badge": "Formule gratuite",
+    "exam": {
+      "on": "Examen le {date}",
+      "days_left": "Encore {n} jours",
+      "one_day": "Encore 1 jour",
+      "today": "Votre examen a lieu aujourd’hui — bonne chance !",
+      "passed": "Cette date est passée. Mettez-la à jour si besoin.",
+      "set": "Indiquez la date de votre examen",
+      "set_hint": "Suivez le compte à rebours jusqu’au jour J",
+      "edit": "Modifier"
+    },
+    "invite": {
+      "title": "Invitez des amis, gagnez un examen blanc",
+      "progress": "{n} partages sur 5",
+      "bonus": "Examens blancs bonus disponibles : {n}"
+    },
+    "upgrade": {
+      "title": "Débloquez toutes les questions",
+      "body": "Les 854 questions et des examens blancs illimités, en un seul paiement.",
+      "cta": "Voir les formules"
+    },
+    "menu": {
+      "saved": "Questions enregistrées",
+      "saved_sub": "Les questions que vous avez mises de côté",
+      "history": "Historique des examens",
+      "history_sub": "Vos résultats aux examens blancs",
+      "settings_sub": "Langue, apparence, compte",
+      "help": "Aide et assistance",
+      "app_language": "Langue de l’application",
+      "privacy": "Politique de confidentialité"
+    },
+    "guest": {
+      "title": "Vous utilisez PrepCivic en invité",
+      "body": "Créez un compte gratuit pour sauvegarder votre progression, synchroniser vos appareils et obtenir votre examen blanc gratuit.",
+      "create": "Créer un compte gratuit",
+      "have_account": "Vous avez déjà un compte ?",
+      "login": "Se connecter"
+    },
+    "edit_screen": {
+      "title": "Modifier le profil",
+      "name": "Nom complet",
+      "name_error": "Saisissez votre nom",
+      "email": "E-mail",
+      "email_verified": "E-mail · vérifié",
+      "goal": "Je prépare",
+      "goals": {
+        "multi_year": "Carte pluriannuelle",
+        "ten_year": "Carte 10 ans",
+        "nationality": "Nationalité",
+        "exploring": "Je découvre"
+      },
+      "date": "Date de l’examen",
+      "date_hint": "Choisir une date",
+      "clear_date": "Supprimer la date",
+      "save": "Enregistrer",
+      "saved": "Profil mis à jour",
+      "save_failed": "Impossible d’enregistrer vos modifications. Vérifiez votre connexion et réessayez."
+    },
+    "invite_screen": {
+      "title": "Inviter des amis",
+      "hero_title": "Gagnez un examen blanc gratuit",
+      "hero_body": "Partagez PrepCivic avec vos amis. Tous les 5 partages réussis, vous gagnez 1 examen blanc supplémentaire.",
+      "progress": "{n} partages sur 5",
+      "remaining": "Encore {n}",
+      "link_label": "Votre lien d’invitation",
+      "copy": "Copier",
+      "copied": "Lien copié",
+      "how": "Comment ça marche",
+      "step1": "Touchez Partager et choisissez une application ou un ami",
+      "step2": "Chaque partage réussi compte pour votre récompense",
+      "step3": "Tous les 5 partages débloquent 1 examen blanc supplémentaire",
+      "share": "Partager le lien",
+      "share_subject": "PrepCivic",
+      "share_text": "Je prépare l’examen civique français avec PrepCivic : 854 questions d’entraînement avec traductions et des examens blancs chronométrés. {url}",
+      "reward": "Vous avez gagné un examen blanc bonus !",
+      "bonus": "Examens blancs bonus disponibles : {n}",
+      "record_failed": "Impossible d’enregistrer ce partage. Vérifiez votre connexion.",
+      "guest": "Créez un compte gratuit pour gagner des examens blancs bonus en partageant."
+    }
+  }
+}

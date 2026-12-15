@@ -34,7 +34,7 @@ abstract final class Routes {
 
   // Premium
   static const paywall = '/premium';
-  static const purchaseSuccess = '/premium/success';
+  static const purchaseSuccess = '/purchase-success';
 
   // Profile & settings
   static const editProfile = '/profile/edit';

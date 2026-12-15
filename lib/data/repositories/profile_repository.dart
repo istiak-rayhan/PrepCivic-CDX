@@ -37,7 +37,13 @@ class ProfileData {
 abstract class ProfileRepository {
   const ProfileRepository();
   Future<ProfileData?> load();
-  Future<void> update({String? name, String? goal, DateTime? examDate});
+  /// Null arguments are left unchanged; pass [clearExamDate] to remove it.
+  Future<void> update({
+    String? name,
+    String? goal,
+    DateTime? examDate,
+    bool clearExamDate = false,
+  });
 
   /// Records a share; returns the updated profile. Every 5 confirmed shares
   /// grant one bonus mock exam.
@@ -77,7 +83,12 @@ class FirestoreProfileRepository extends ProfileRepository {
   }
 
   @override
-  Future<void> update({String? name, String? goal, DateTime? examDate}) async {
+  Future<void> update({
+    String? name,
+    String? goal,
+    DateTime? examDate,
+    bool clearExamDate = false,
+  }) async {
     final doc = _doc;
     if (doc == null) return;
     if (name != null) {
@@ -87,6 +98,7 @@ class FirestoreProfileRepository extends ProfileRepository {
       if (name != null) 'name': name,
       if (goal != null) 'goal': goal,
       if (examDate != null) 'exam_date': examDate.toIso8601String(),
+      if (examDate == null && clearExamDate) 'exam_date': FieldValue.delete(),
     }, SetOptions(merge: true)).timeout(const Duration(seconds: 10));
   }
 

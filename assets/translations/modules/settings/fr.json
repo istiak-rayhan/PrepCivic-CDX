@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "title": "Réglages",
+    "groups": {
+      "preferences": "Préférences",
+      "purchases": "Achats",
+      "support": "Assistance",
+      "legal": "Mentions légales",
+      "account": "Compte"
+    },
+    "app_language": "Langue de l’application",
+    "translation_language": "Langue de traduction",
+    "translation_sub": "Affichée sous chaque question",
+    "translation_none": "Aucune",
+    "appearance": "Apparence",
+    "theme": {
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "show_translations": "Afficher les traductions",
+    "show_translations_sub": "Afficher la traduction sous le texte en français",
+    "your_plan": "Votre formule",
+    "restore": "Restaurer les achats",
+    "restoring": "Vérification de vos achats…",
+    "help": "Aide et FAQ",
+    "contact": "Nous contacter",
+    "help_subject": "PrepCivic – Aide",
+    "contact_subject": "PrepCivic – Contact",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "logout": "Se déconnecter",
+    "logout_confirm": {
+      "title": "Se déconnecter ?",
+      "message": "Votre progression reste enregistrée sur votre compte. Reconnectez-vous à tout moment.",
+      "confirm": "Se déconnecter"
+    },
+    "create_account": "Créer un compte",
+    "create_account_sub": "Sauvegardez votre progression et synchronisez vos appareils",
+    "delete": {
+      "row": "Supprimer le compte",
+      "row_sub": "Supprimer définitivement vos données",
+      "title": "Supprimer votre compte ?",
+      "message": "Votre profil, votre progression, l’historique des examens blancs et vos favoris seront définitivement supprimés. Cette action est irréversible.",
+      "purchases_note": "Vos achats restent liés à votre compte Apple/Google et pourront être restaurés plus tard.",
+      "password": "Confirmez avec votre mot de passe",
+      "confirm": "Supprimer définitivement",
+      "keep": "Garder mon compte",
+      "done": "Votre compte a été supprimé.",
+      "errors": {
+        "wrong_password": "Mot de passe incorrect. Rien n’a été supprimé.",
+        "reauth": "Par sécurité, déconnectez-vous, reconnectez-vous puis réessayez.",
+        "too_many": "Trop de tentatives. Patientez quelques minutes puis réessayez.",
+        "network": "Vérifiez votre connexion et réessayez.",
+        "failed": "La suppression n’a pas pu être terminée. Vérifiez votre connexion et réessayez."
+      }
+    },
+    "version": "PrepCivic {version} · Application d’entraînement indépendante",
+    "link_failed": "Impossible d’ouvrir ce lien.",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "app_language_screen": {
+      "title": "Langue de l’application",
+      "subtitle": "Le changement est immédiat. Votre progression est conservée.",
+      "note": "La langue de traduction des questions se règle séparément dans Réglages → Langue de traduction.",
+      "rtl": "de droite à gauche"
+    },
+    "translation_screen": {
+      "title": "Langue de traduction",
+      "subtitle": "Les questions restent en français, comme à l’examen. Choisissez la langue affichée en dessous.",
+      "none_title": "Français uniquement",
+      "none_sub": "Aucune traduction sous les questions"
+    },
+    "languages": {
+      "fr": "Français",
+      "en": "Anglais",
+      "ar": "Arabe",
+      "ur": "Ourdou",
+      "ps": "Pachto",
+      "bn": "Bengali"
+    }
+  }
+}

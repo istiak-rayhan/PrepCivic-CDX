@@ -1,0 +1,31 @@
+{
+  "home": {
+    "greeting_named": "Bonjour, {name}",
+    "greeting": "Bonjour !",
+    "exam_in_days": "Examen dans {n} jours",
+    "exam_tomorrow": "Examen demain – vous êtes prêt",
+    "exam_today": "Jour d'examen – bonne chance !",
+    "motivation": "Un peu de pratique chaque jour fait toute la différence.",
+    "streak_label": "Série de {n} jours d'étude",
+    "settings_tooltip": "Rappels et paramètres",
+    "readiness_title": "Préparation à l'examen",
+    "readiness_semantics": "Préparation à l'examen {n} %",
+    "readiness_gap": "Visez {target} % avant le jour de l'examen. Il vous manque {n} points.",
+    "readiness_ready": "Vous êtes prêt. Continuez à vous entraîner pour rester au top.",
+    "goal_progress": "Objectif du jour · {done} sur {goal} questions",
+    "goal_done": "Objectif atteint · {done} questions aujourd'hui",
+    "continue": "Continuer",
+    "mock_title": "Examen blanc",
+    "mock_meta": "{n} Q · {m} min",
+    "mock_badge_free": "{n} gratuit",
+    "mock_badge_unlimited": "Illimité",
+    "review_title": "Révision ciblée",
+    "review_meta": "Vos questions les plus difficiles",
+    "review_due": "{n} à revoir aujourd'hui",
+    "review_none": "Rien à revoir pour l'instant",
+    "continue_title": "Continuer l'entraînement",
+    "mastered_pct": "{n} % maîtrisé",
+    "upsell_title": "Débloquez les {n} questions",
+    "upsell_subtitle": "Accès à vie"
+  }
+}

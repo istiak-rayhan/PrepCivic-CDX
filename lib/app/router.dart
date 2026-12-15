@@ -209,13 +209,11 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: Routes.paywall,
         parentNavigatorKey: rootNavigatorKey,
         pageBuilder: (_, s) => modal(s, const PaywallScreen()),
-        routes: [
-          GoRoute(
-            path: 'success',
-            parentNavigatorKey: rootNavigatorKey,
-            builder: (_, _) => const PurchaseSuccessScreen(),
-          ),
-        ],
+      ),
+      GoRoute(
+        path: Routes.purchaseSuccess,
+        parentNavigatorKey: rootNavigatorKey,
+        builder: (_, _) => const PurchaseSuccessScreen(),
       ),
       GoRoute(
         path: Routes.settings,

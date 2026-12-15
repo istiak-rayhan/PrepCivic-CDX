@@ -54,7 +54,9 @@ class MemorySessions extends SessionRepository {
   final SessionIdentity? initial;
   final bool guest;
   final String access;
-  final changes = StreamController<SessionIdentity?>();
+  // Broadcast so closing never waits for a listener (screens that never
+  // read the session would otherwise hang teardown).
+  final changes = StreamController<SessionIdentity?>.broadcast();
   int tierCalls = 0;
   bool fail = false;
   Completer<String>? pending;

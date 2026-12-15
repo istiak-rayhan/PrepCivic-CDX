@@ -131,7 +131,9 @@ class AppTopBar extends StatelessWidget implements PreferredSizeWidget {
             children: [
               if (showBack)
                 AppIconButton(
-                  icon: context.isRtl ? Icons.chevron_right_rounded : backIcon,
+                  icon: context.isRtl && backIcon == Icons.chevron_left_rounded
+                      ? Icons.chevron_right_rounded
+                      : backIcon,
                   tooltip: backTooltip ??
                       MaterialLocalizations.of(context).backButtonTooltip,
                   onPressed:

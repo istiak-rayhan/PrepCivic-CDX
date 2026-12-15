@@ -102,7 +102,9 @@ class AppProgressBar extends StatelessWidget {
         borderRadius: Radii.all(Radii.full),
         child: SizedBox(
           height: height,
+          width: double.infinity,
           child: Stack(
+            fit: StackFit.expand,
             children: [
               Positioned.fill(
                 child: ColoredBox(color: trackColor ?? c.surfaceAlt),

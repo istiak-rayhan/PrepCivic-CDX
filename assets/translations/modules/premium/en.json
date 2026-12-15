@@ -1,1 +1,59 @@
-{}
+{
+  "premium": {
+    "close": "Close",
+    "restore": "Restore",
+    "title": "PrepCivic Premium",
+    "subtitle": "Pay once. Keep access until your exam — and after.",
+    "benefits": {
+      "questions": "All 854 practice questions with translations",
+      "mocks": "Unlimited timed mock exams",
+      "lifetime": "Lifetime access, no subscription",
+      "restore": "Restore on a new phone with your store account"
+    },
+    "plans": {
+      "multi_year": {
+        "title": "2–4 year card",
+        "subtitle": "Lifetime access · all practice and mock exams"
+      },
+      "ten_year": {
+        "title": "10-year card",
+        "subtitle": "Lifetime access · all practice and mock exams"
+      },
+      "nationality": {
+        "title": "Nationality",
+        "subtitle": "Lifetime access · all practice and mock exams"
+      }
+    },
+    "same_content": "Every plan unlocks the same questions and mock exams. Pick the one that matches your application.",
+    "popular": "Most popular",
+    "one_time": "one-time",
+    "unavailable": "unavailable",
+    "loading": "Loading plans…",
+    "unlock_for": "Unlock for {price}",
+    "unlock": "Unlock Premium",
+    "legal": "One-time payment. No subscription, no auto-renewal.",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "errors": {
+      "billing_not_allowed": "Purchases are unavailable on this device or account. Check your store sign-in, then try again.",
+      "load_failed": "We couldn't load the plans. Check your connection and try again.",
+      "unavailable": "Some plans are unavailable right now. Try again or contact support."
+    },
+    "messages": {
+      "account_changed": "Your account changed. Reopen this page and try again.",
+      "access_pending": "Your access isn't confirmed yet. Do not pay again — try Restore in a moment or contact support.",
+      "payment_failed": "The payment couldn't be completed. Please try again.",
+      "plan_unavailable": "This plan is unavailable right now.",
+      "restore_success": "Purchases restored. Premium is unlocked.",
+      "restore_empty": "No purchases found for this store account.",
+      "restore_failed": "We couldn't restore your purchases. Please try again."
+    },
+    "success": {
+      "title": "Welcome to Premium!",
+      "body": "Your {plan} plan is active. Every question and unlimited mock exams are now unlocked.",
+      "receipt": "Your receipt is sent by the App Store or Google Play. Use Restore purchases on a new device.",
+      "start_exam": "Start a mock exam",
+      "home": "Go to home"
+    }
+  }
+}

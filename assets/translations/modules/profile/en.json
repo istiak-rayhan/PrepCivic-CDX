@@ -1,1 +1,88 @@
-{}
+{
+  "profile": {
+    "title": "Profile",
+    "settings": "Settings",
+    "edit": "Edit profile",
+    "fallback_name": "Candidate",
+    "premium_badge": "Premium · {plan}",
+    "free_badge": "Free plan",
+    "exam": {
+      "on": "Exam on {date}",
+      "days_left": "{n} days to go",
+      "one_day": "1 day to go",
+      "today": "Your exam is today — good luck!",
+      "passed": "This date has passed. Update it if needed.",
+      "set": "Set your exam date",
+      "set_hint": "Get a countdown to exam day",
+      "edit": "Edit"
+    },
+    "invite": {
+      "title": "Invite friends, earn a mock exam",
+      "progress": "{n} of 5 shares",
+      "bonus": "Bonus mock exams available: {n}"
+    },
+    "upgrade": {
+      "title": "Unlock every question",
+      "body": "All 854 questions and unlimited mock exams, with one payment.",
+      "cta": "See plans"
+    },
+    "menu": {
+      "saved": "Saved questions",
+      "saved_sub": "Questions you bookmarked",
+      "history": "Exam history",
+      "history_sub": "Your mock exam results",
+      "settings_sub": "Language, appearance, account",
+      "help": "Help & support",
+      "app_language": "App language",
+      "privacy": "Privacy policy"
+    },
+    "guest": {
+      "title": "You’re using PrepCivic as a guest",
+      "body": "Create a free account to save your progress, sync devices and get your free mock exam.",
+      "create": "Create free account",
+      "have_account": "Already have an account?",
+      "login": "Log in"
+    },
+    "edit_screen": {
+      "title": "Edit profile",
+      "name": "Full name",
+      "name_error": "Enter your name",
+      "email": "Email",
+      "email_verified": "Email · verified",
+      "goal": "Preparing for",
+      "goals": {
+        "multi_year": "Multi-year card",
+        "ten_year": "10-year card",
+        "nationality": "Nationality",
+        "exploring": "Just exploring"
+      },
+      "date": "Exam date",
+      "date_hint": "Choose a date",
+      "clear_date": "Remove exam date",
+      "save": "Save changes",
+      "saved": "Profile updated",
+      "save_failed": "We couldn't save your changes. Check your connection and try again."
+    },
+    "invite_screen": {
+      "title": "Invite friends",
+      "hero_title": "Earn a free mock exam",
+      "hero_body": "Share PrepCivic with friends. Every 5 completed shares earn you 1 extra mock exam.",
+      "progress": "{n} of 5 shares",
+      "remaining": "{n} to go",
+      "link_label": "Your invite link",
+      "copy": "Copy",
+      "copied": "Link copied",
+      "how": "How it works",
+      "step1": "Tap Share and pick an app or a friend",
+      "step2": "Each completed share counts towards your reward",
+      "step3": "Every 5 shares unlock 1 extra mock exam",
+      "share": "Share invite link",
+      "share_subject": "PrepCivic",
+      "share_text": "I'm preparing for the French civic exam with PrepCivic: 854 practice questions with translations and timed mock exams. {url}",
+      "reward": "You earned a bonus mock exam!",
+      "bonus": "Bonus mock exams available: {n}",
+      "record_failed": "We couldn't record this share. Check your connection.",
+      "guest": "Create a free account to earn bonus mock exams when you share."
+    }
+  }
+}
