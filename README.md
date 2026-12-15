@@ -4,6 +4,10 @@ This is the independently maintained, audited and corrected PrepCivic mobile app
 
 Repository name: `PrepCivic-CDX`. The application name, Firebase configuration, RevenueCat product identifiers and store bundle ID remain those of PrepCivic so builds can update the existing app.
 
+## Architecture
+
+New developers and agents: start with [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for product overview, layers, entitlements, data, flows, and conventions.
+
 ## Review and validation
 
 Read [AUDIT.md](AUDIT.md) for the implemented fixes, remaining findings and TestFlight acceptance checks. [SOURCE_CHANGES.md](SOURCE_CHANGES.md) lists changes against the supplied original ZIP.
